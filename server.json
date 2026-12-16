@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.videoredaction/video-blackout",
+  "title": "Video Blackout — Offline Video Redaction",
+  "description": "100% offline Windows MCP server & CLI to permanently redact faces, license plates, static boxes, and spoken audio PII into hard-coded H.264 MP4s without uploading footage.",
+  "websiteUrl": "https://videoredaction.io/en/mcp",
+  "repository": {
+    "url": "https://github.com/topworld87/VideoRedactionMCP",
+    "source": "github"
+  },
+  "version": "2.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@videoredaction/mcp-server",
+      "version": "2.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VIDEOBLACKOUT_CLI",
+          "description": "Optional absolute path to vb-cli.exe if Video Blackout is installed outside PATH or default Program Files.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@videoredaction/mcp-server",
+  "version": "2.1.0",
+  "description": "Offline Windows MCP server for Video Blackout — permanently redact faces, license plates, static boxes, and spoken audio PII into hard-coded H.264 MP4s without uploading footage.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "video-blackout-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "SKILL.md",
+    "server.json",
+    "glama.json"
+  ],
+  "mcpName": "io.videoredaction/video-blackout",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "video-redaction",
+    "face-blur",
+    "license-plate-blur",
+    "audio-redaction",
+    "pii-redaction",
+    "offline",
+    "privacy",
+    "foia",
+    "gdpr",
+    "windows"
+  ],
+  "homepage": "https://videoredaction.io/en/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/topworld87/VideoRedactionMCP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/topworld87/VideoRedactionMCP/issues"
+  },
+  "author": "FlyAllRisk <support@videoredaction.io>",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
