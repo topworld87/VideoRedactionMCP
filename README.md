@@ -1,13 +1,25 @@
 # Video Blackout MCP Server & CLI
 
+[![Video Blackout MCP server on Glama](https://glama.ai/mcp/servers/topworld87/VideoRedactionMCP/badges/score.svg)](https://glama.ai/mcp/servers/topworld87/VideoRedactionMCP)
+
 100% offline **Model Context Protocol (MCP)** server and headless CLI (`vb-cli`) for **[Video Blackout](https://videoredaction.io/en/mcp)** on Windows 10 / Windows 11 (x64).
 
 Let AI agents (Claude Desktop, Cursor, VS Code, Windsurf, Antigravity, OpenClaw) permanently redact faces, license plates, static regions, and spoken audio PII into hard-coded H.264 MP4 files — **without uploading video footage to any cloud server**.
 
 - Website & full docs: **[https://videoredaction.io/en/mcp](https://videoredaction.io/en/mcp)**
+- Glama MCP directory listing: **[glama.ai/mcp/servers/topworld87/VideoRedactionMCP](https://glama.ai/mcp/servers/topworld87/VideoRedactionMCP)**
 - Download Windows app (includes `vb-cli.exe`): **[videoredaction.io/en/download](https://videoredaction.io/en/download)**
 - Microsoft Store (registers `vb-cli.exe` automatically): **[9NW2SG3S4L89](https://apps.microsoft.com/detail/9NW2SG3S4L89)**
 - License: **GNU AGPL-3.0**
+
+---
+
+## Glama MCP Server Listing
+
+View Video Blackout on the **[Glama MCP Servers Directory](https://glama.ai/mcp/servers/topworld87/VideoRedactionMCP)** to:
+
+- Browse all 5 exposed MCP tools (`get_status`, `list_asr_models`, `inspect_video`, `redact_video`, `batch_redact_videos`) and review its quality and security score.
+- Inspect and test the server schema online using the **[Glama MCP Inspector](https://glama.ai/mcp/inspector)** before installing locally.
 
 ---
 
